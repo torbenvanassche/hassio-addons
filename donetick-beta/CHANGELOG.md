@@ -2,6 +2,22 @@
 > [!WARNING]
 > This release is intended for testing purposes only. Please do not use it with production data, as frequent updates and architectural changes may occur between pre-release versions.
 
+## 0.1.92-beta.4:
+> [!WARNING]
+> This release is intended for testing purposes only. Please do not use it with production data, as frequent updates and architectural changes may occur between pre-release versions.
+
+## Changelog
+* 06f6f83ee0bebc2463546b8280d093130b5cf51f: Fix schedule bounds on edit, unarchive and MCP updates (@meauxt)
+* aa2a56d3b52c4e3349937431731fa9e621ddc931: Add time away so tasks are covered or wait until members return (@meauxt)
+* 81f6511c1fef85c45a9acf3b76d8fca822395778: Make away handling simpler: pass on rotating turns, hold the rest (@meauxt)
+* 9e8e0b1ecc211b64d634adbb242a072998834650: Keep concurrent changes from undoing or deadlocking away handling (@meauxt)
+* 321a359586c898f4a4e145476fabc8bb2a12904f: Add emailed account deletion link for passwordless accounts (@meauxt)
+* 11635db564a442c4b2f5906107ab4fa1ca3d06c3: Fix password reset for email case differences and token expiry (@meauxt)
+* 742514534e9f709f27386c3a96f588b4ef6bf148: Merge pull request #1083 from donetick/meauxt/account-deletion (@meauxt)
+* 5a6a072b86b834f460f622853ccca3f1f894e332: Merge pull request #1079 from donetick/meauxt/schedule-bounds-followup (@meauxt)
+* 8ea6bbbfd2e83e6b3e46425ac2ce59b95d4827cc: Merge remote-tracking branch 'origin/develop' into meauxt/support-vacation (@meauxt)
+* 77a8feeaa520e47dfca7c3ab9b1dcdb938b416bd: Merge pull request #1080 from donetick/meauxt/support-vacation (@meauxt)
+
 ## 0.1.92-beta.3:
 > [!WARNING]
 > This release is intended for testing purposes only. Please do not use it with production data, as frequent updates and architectural changes may occur between pre-release versions.
