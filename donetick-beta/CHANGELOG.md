@@ -2,6 +2,16 @@
 > [!WARNING]
 > This release is intended for testing purposes only. Please do not use it with production data, as frequent updates and architectural changes may occur between pre-release versions.
 
+## 0.1.92-beta.8:
+> [!WARNING]
+> This release is intended for testing purposes only. Please do not use it with production data, as frequent updates and architectural changes may occur between pre-release versions.
+
+## Changelog
+* bec77c473787b82c8ce33fa4b3358921bd0f8fdc: Require active circle membership for task assignment and rotation (@meauxt)
+* 4eb6f6acda1d52281ac34eb3614d1636513781e3: Report configured circle capacity to invitation screens (@meauxt)
+* ef5f6d01efbd1ca35f4e04b1af0a99cf4eb9dfb8: Let signed-in invitees check the circle name before requesting access (@meauxt)
+* 887454e7f62cc14e4df93b008578352cd42cebf8: Merge pull request #1093 from donetick/meauxt/active-assignees-12127 (@meauxt)
+
 ## 0.1.92-beta.7:
 > [!WARNING]
 > This release is intended for testing purposes only. Please do not use it with production data, as frequent updates and architectural changes may occur between pre-release versions.
